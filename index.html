@@ -1,4 +1,4 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
@@ -8,7 +8,7 @@
   <meta name="theme-color" content="#08080b">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -19,6 +19,7 @@
         <span>lenahan<span class="muted">.systems</span></span>
       </a>
       <nav class="nav" aria-label="Primary">
+        <a href="#repositories">Repositories</a>
         <a href="#work">Systems</a>
         <a href="#capabilities">Capabilities</a>
         <a href="resume.html">Resume</a>
@@ -40,7 +41,7 @@
           <a class="btn btn-quiet" href="mailto:ril.lenahan@gmail.com">ril.lenahan@gmail.com</a>
         </div>
 
-        <dl class="metrics" aria-label="Verified local checks">
+        <dl class="metrics">
           <div>
             <dt>Playwright Demo</dt>
             <dd>35 / 35 pass</dd>
@@ -58,6 +59,31 @@
             <dd>CoachOS · 20 clients</dd>
           </div>
         </dl>
+      </section>
+
+      <section id="repositories" class="section">
+        <div class="section-head">
+          <h2>Verified Public Repositories</h2>
+          <p class="muted">131 tests passed across four suites in GitHub Actions on December 27, 2026. Badges show current workflow status.</p>
+        </div>
+        <div class="repo-list">
+          <article class="repo-row">
+            <div><h3><a href="https://github.com/rillenahan1234/playwright-e2e-api-harness">Playwright E2E &amp; REST API Harness &nearr;</a></h3><p>35 tests · Browser and API flows, isolated workspaces, fault injection, and retries.</p></div>
+            <a class="ci-link" href="https://github.com/rillenahan1234/playwright-e2e-api-harness/actions" aria-label="View Playwright harness GitHub Actions"><img src="https://github.com/rillenahan1234/playwright-e2e-api-harness/actions/workflows/ci.yml/badge.svg?branch=main" alt="Playwright CI status"></a>
+          </article>
+          <article class="repo-row">
+            <div><h3><a href="https://github.com/rillenahan1234/py-sql-ops-integrity-pipeline">Python + SQL Ops Integrity Pipeline &nearr;</a></h3><p>35 tests · Replay protection, quarantine audits, and SQLite ledger reconciliation.</p></div>
+            <a class="ci-link" href="https://github.com/rillenahan1234/py-sql-ops-integrity-pipeline/actions" aria-label="View ops pipeline GitHub Actions"><img src="https://github.com/rillenahan1234/py-sql-ops-integrity-pipeline/actions/workflows/ci.yml/badge.svg?branch=main" alt="Ops pipeline CI status"></a>
+          </article>
+          <article class="repo-row">
+            <div><h3><a href="https://github.com/rillenahan1234/coachos-architecture-showcase">CoachOS PostgreSQL RLS &amp; Webhook Showcase &nearr;</a></h3><p>26 tests · Tenant isolation, check-in constraints, and Stripe event replay against PostgreSQL 16.</p></div>
+            <a class="ci-link" href="https://github.com/rillenahan1234/coachos-architecture-showcase/actions" aria-label="View CoachOS showcase GitHub Actions"><img src="https://github.com/rillenahan1234/coachos-architecture-showcase/actions/workflows/ci.yml/badge.svg?branch=main" alt="CoachOS showcase CI status"></a>
+          </article>
+          <article class="repo-row">
+            <div><h3><a href="https://github.com/rillenahan1234/market-tape-qa-fixture">Financial Market-Tape QA &amp; DST Fixture &nearr;</a></h3><p>35 tests · Time zones, early close, trade corrections, and Decimal VWAP.</p></div>
+            <a class="ci-link" href="https://github.com/rillenahan1234/market-tape-qa-fixture/actions" aria-label="View market-tape fixture GitHub Actions"><img src="https://github.com/rillenahan1234/market-tape-qa-fixture/actions/workflows/ci.yml/badge.svg?branch=main" alt="Market-tape fixture CI status"></a>
+          </article>
+        </div>
       </section>
 
       <section id="work" class="section">
@@ -84,7 +110,7 @@
               <li>Simulates a successful server write followed by a dropped network reply to confirm retrying and reloading leaves one ticket, not a duplicate.</li>
               <li>Runs in GitHub Actions CI with isolated per-test workspaces and publishable HTML reports and traces.</li>
             </ul>
-            <div class="tags" aria-label="Stack">
+            <div class="tags">
               <span>Playwright</span><span>TypeScript</span><span>REST API</span><span>POM</span><span>GitHub Actions</span>
             </div>
           </article>
@@ -106,7 +132,7 @@
               <li>Across two synthetic billing feeds (20 rows), posts 12 valid charges ($380.00), quarantines 8 malformed/duplicate rows, and flags a $5.00 account balance shortfall automatically.</li>
               <li>Verified across Python 3.11 and 3.12 with 35 pytest tests, Ruff lint, and GitHub Actions CI.</li>
             </ul>
-            <div class="tags" aria-label="Stack">
+            <div class="tags">
               <span>Python</span><span>SQL / SQLite</span><span>pytest</span><span>Decimal</span><span>SHA-256</span><span>GitHub Actions</span>
             </div>
           </article>
@@ -127,7 +153,7 @@
               <li>Proves why timestamp deduplication silently drops real print volume when two trades share an identical millisecond timestamp.</li>
               <li>Verifies exact Decimal OHLCV and VWAP aggregation across regular sessions and 1:00 PM ET early-close boundaries (35 pytest cases across Python 3.11 and 3.12).</li>
             </ul>
-            <div class="tags" aria-label="Stack">
+            <div class="tags">
               <span>Python</span><span>Decimal</span><span>ZoneInfo / DST</span><span>pytest</span><span>GitHub Actions</span>
             </div>
           </article>
@@ -148,7 +174,7 @@
               <li>Mapped spreadsheet lookups (VLOOKUP, SUMIF, validation rules, nutrition targets) into PostgreSQL tables on Supabase with Row-Level Security (RLS) isolation verified in CI.</li>
               <li>Connected Stripe billing (with unique event-ID idempotency), Cloudflare R2 uploads, and Vercel deployments while handling bug triage and weekly client checks.</li>
             </ul>
-            <div class="tags" aria-label="Stack">
+            <div class="tags">
               <span>React</span><span>TypeScript</span><span>Vite</span><span>Supabase / PostgreSQL</span><span>Stripe</span><span>Cloudflare R2</span><span>Vercel</span>
             </div>
           </article>
@@ -169,7 +195,7 @@
               <li>Swift core test suite verifies older saved-data decoding, tied word timestamps, and reading sessions crossing midnight (125 passed, 2 optional media cases skipped, 0 failed).</li>
               <li>Desktop Node, pytest, and multi-viewport Playwright smoke scripts check restored UI state, schema validation, and batch audio-text duration/archive integrity before file swaps.</li>
             </ul>
-            <div class="tags" aria-label="Stack">
+            <div class="tags">
               <span>Python</span><span>Playwright</span><span>pytest</span><span>React</span><span>SwiftUI / XCTest</span>
             </div>
           </article>

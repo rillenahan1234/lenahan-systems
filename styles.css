@@ -401,3 +401,28 @@ h3 {
     overflow-wrap: anywhere;
   }
 }
+
+.repo-list {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--surface);
+}
+
+.repo-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 18px 20px;
+}
+
+.repo-row + .repo-row { border-top: 1px solid var(--line); }
+.repo-row h3 { font-size: 15px; }
+.repo-row h3 a:hover { color: var(--signal); }
+.repo-row p { margin: 5px 0 0; color: var(--mute); font-size: 13px; }
+.ci-link { flex-shrink: 0; line-height: 1; }
+.ci-link img { display: block; max-width: 100%; }
+
+@media (max-width: 480px) {
+  .repo-row { align-items: flex-start; flex-direction: column; }
+}
