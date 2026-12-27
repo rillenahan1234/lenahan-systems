@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Riley Lenahan | QA Automation &amp; Technical Operations</title>
+  <meta name="description" content="Riley Lenahan tests browser workflows with Playwright, reconciles operational data imports with Python and SQL, and builds internal web tools.">
+  <meta name="theme-color" content="#08080b">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="lenahan.systems home">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>lenahan<span class="muted">.systems</span></span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="#work">Systems</a>
+        <a href="#capabilities">Capabilities</a>
+        <a href="resume.html">Resume</a>
+        <a class="btn btn-quiet" href="mailto:ril.lenahan@gmail.com">Contact</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <p class="eyebrow">Mesa, AZ · Remote &amp; Async</p>
+        <h1>I test browser workflows and reconcile data imports.</h1>
+        <p class="lead">
+          QA Automation and Technical Operations. I build Playwright End-to-End (E2E) and REST API test harnesses,
+          Python and SQL operational audit pipelines, and React/PostgreSQL internal tools that replace fragile spreadsheets.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="resume.html">View Resume</a>
+          <a class="btn btn-quiet" href="https://github.com/rillenahan1234" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn btn-quiet" href="mailto:ril.lenahan@gmail.com">ril.lenahan@gmail.com</a>
+        </div>
+
+        <dl class="metrics" aria-label="Verified local checks">
+          <div>
+            <dt>Playwright Demo</dt>
+            <dd>35 / 35 pass</dd>
+          </div>
+          <div>
+            <dt>SQL Ops Pipeline</dt>
+            <dd>35 / 35 pass</dd>
+          </div>
+          <div>
+            <dt>Swift Core Suite</dt>
+            <dd>125 pass · 0 fail</dd>
+          </div>
+          <div>
+            <dt>Live Client App</dt>
+            <dd>CoachOS · 20 clients</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section id="work" class="section">
+        <div class="section-head">
+          <h2>Shipped Systems &amp; Public Verification Samples</h2>
+          <p class="muted">Real client software alongside runnable Playwright and Python/SQL verification repos.</p>
+        </div>
+
+        <div class="projects">
+          <article class="card">
+            <div class="card-top">
+              <div>
+                <p class="card-kicker">Playwright + TypeScript · Public Repo</p>
+                <h3><a href="https://github.com/rillenahan1234/playwright-e2e-api-harness" target="_blank" rel="noopener">Can a Retry Create a Second Ticket? (E2E &amp; API Harness) &nearr;</a></h3>
+              </div>
+              <span class="pill">35 passed · 0 flaky</span>
+            </div>
+            <p class="card-desc">
+              Self-contained ticket dashboard and REST API test harness verifying idempotent retries after dropped
+              responses, Page Object Model (POM) locators, fault injection, and mobile/desktop layouts.
+            </p>
+            <ul class="bullets">
+              <li>15 REST API contract checks plus 10 browser scenarios verified at 1440x900 desktop and 390x844 mobile with zero horizontal overflow.</li>
+              <li>Simulates a successful server write followed by a dropped network reply to confirm retrying and reloading leaves one ticket, not a duplicate.</li>
+              <li>Runs in GitHub Actions CI with isolated per-test workspaces and publishable HTML reports and traces.</li>
+            </ul>
+            <div class="tags" aria-label="Stack">
+              <span>Playwright</span><span>TypeScript</span><span>REST API</span><span>POM</span><span>GitHub Actions</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-top">
+              <div>
+                <p class="card-kicker">Python + SQL · Public Repo</p>
+                <h3><a href="https://github.com/rillenahan1234/py-sql-ops-integrity-pipeline" target="_blank" rel="noopener">Why Is the Closing Balance $5 Short? (Ops Integrity Pipeline) &nearr;</a></h3>
+              </div>
+              <span class="pill">35 pytest · stdlib</span>
+            </div>
+            <p class="card-desc">
+              Idempotent CSV-to-SQL operational ingestion and reconciliation pipeline with SHA-256 batch tracking,
+              explicit row quarantine codes, and SQL CTE/window-function anomaly audits.
+            </p>
+            <ul class="bullets">
+              <li>Validates currency with Decimal (no float rounding bugs), routes invalid rows to a quarantine table with machine-readable reason codes, and prevents duplicate charges on file replay.</li>
+              <li>Across two synthetic billing feeds (20 rows), posts 12 valid charges ($380.00), quarantines 8 malformed/duplicate rows, and flags a $5.00 account balance shortfall automatically.</li>
+              <li>Verified across Python 3.11 and 3.12 with 35 pytest tests, Ruff lint, and GitHub Actions CI.</li>
+            </ul>
+            <div class="tags" aria-label="Stack">
+              <span>Python</span><span>SQL / SQLite</span><span>pytest</span><span>Decimal</span><span>SHA-256</span><span>GitHub Actions</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-top">
+              <div>
+                <p class="card-kicker">Financial Data QA · Public Repo</p>
+                <h3><a href="https://github.com/rillenahan1234/market-tape-qa-fixture" target="_blank" rel="noopener">Market-Tape Replay, DST &amp; Decimal VWAP Verification &nearr;</a></h3>
+              </div>
+              <span class="pill">35 pytest · zero deps</span>
+            </div>
+            <p class="card-desc">
+              Synthetic financial market-tape QA harness testing duplicate event replays, same-millisecond distinct
+              prints, late cancels/corrections, and EST/EDT/Phoenix session boundaries.
+            </p>
+            <ul class="bullets">
+              <li>Proves why timestamp deduplication silently drops real print volume when two trades share an identical millisecond timestamp.</li>
+              <li>Verifies exact Decimal OHLCV and VWAP aggregation across regular sessions and 1:00 PM ET early-close boundaries (35 pytest cases across Python 3.11 and 3.12).</li>
+            </ul>
+            <div class="tags" aria-label="Stack">
+              <span>Python</span><span>Decimal</span><span>ZoneInfo / DST</span><span>pytest</span><span>GitHub Actions</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-top">
+              <div>
+                <p class="card-kicker">Client Web App · Sanitized Architecture Repo</p>
+                <h3><a href="https://github.com/rillenahan1234/coachos-architecture-showcase" target="_blank" rel="noopener">CoachOS: Replacing a 4-Tab Spreadsheet with PostgreSQL &nearr;</a></h3>
+              </div>
+              <span class="pill">20 clients · 26 RLS tests</span>
+            </div>
+            <p class="card-desc">
+              Built and maintain the web platform supporting my coaching practice, moving check-ins, program delivery,
+              progress tracking, and messaging out of four Google Sheets tabs into separate coach and client views.
+            </p>
+            <ul class="bullets">
+              <li>Mapped spreadsheet lookups (VLOOKUP, SUMIF, validation rules, nutrition targets) into PostgreSQL tables on Supabase with Row-Level Security (RLS) isolation verified in CI.</li>
+              <li>Connected Stripe billing (with unique event-ID idempotency), Cloudflare R2 uploads, and Vercel deployments while handling bug triage and weekly client checks.</li>
+            </ul>
+            <div class="tags" aria-label="Stack">
+              <span>React</span><span>TypeScript</span><span>Vite</span><span>Supabase / PostgreSQL</span><span>Stripe</span><span>Cloudflare R2</span><span>Vercel</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-top">
+              <div>
+                <p class="card-kicker">Desktop + iOS App · Automated Testing</p>
+                <h3>Milemark: Local-First Windows &amp; iOS Tracking App</h3>
+              </div>
+              <span class="pill">125 Swift tests</span>
+            </div>
+            <p class="card-desc">
+              Personal Windows desktop (Python/pywebview/React) and iOS (SwiftUI) tracking app with Windows DPAPI local
+              storage, LAN daily-log sync, and automated regression checks.
+            </p>
+            <ul class="bullets">
+              <li>Swift core test suite verifies older saved-data decoding, tied word timestamps, and reading sessions crossing midnight (125 passed, 2 optional media cases skipped, 0 failed).</li>
+              <li>Desktop Node, pytest, and multi-viewport Playwright smoke scripts check restored UI state, schema validation, and batch audio-text duration/archive integrity before file swaps.</li>
+            </ul>
+            <div class="tags" aria-label="Stack">
+              <span>Python</span><span>Playwright</span><span>pytest</span><span>React</span><span>SwiftUI / XCTest</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="capabilities" class="section">
+        <div class="section-head">
+          <h2>How I Help Teams</h2>
+          <p class="muted">Available for remote QA Automation and Technical Operations roles.</p>
+        </div>
+
+        <div class="grid-3">
+          <div class="card compact">
+            <p class="card-kicker">01 · Quality Engineering</p>
+            <h3>QA &amp; E2E Automation</h3>
+            <p class="muted">
+              Playwright browser and REST API suites, pytest schema checks, flaky test isolation, and clear reproduction steps that keep regressions out of production.
+            </p>
+          </div>
+
+          <div class="card compact">
+            <p class="card-kicker">02 · Operations Engineering</p>
+            <h3>Technical &amp; Data Ops</h3>
+            <p class="muted">
+              Python and SQL data imports, balance reconciliation, spreadsheet-to-PostgreSQL migrations, Salesforce ticket handling, and operational runbooks.
+            </p>
+          </div>
+
+          <div class="card compact">
+            <p class="card-kicker">03 · Internal Tools</p>
+            <h3>Workflow Replacement</h3>
+            <p class="muted">
+              Turning fragile multi-tab spreadsheets and repetitive copy-paste steps into clean, tested internal web tools backed by relational databases.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section cta-band">
+        <div>
+          <h2>Hiring for Remote QA Automation or Technical Ops?</h2>
+          <p class="muted">Send the role description, core hours, and release cadence by email. I reply directly.</p>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="mailto:ril.lenahan@gmail.com">Email Riley</a>
+          <a class="btn btn-quiet" href="resume.html">Open Resume</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>&copy; 2026 Riley Lenahan · lenahan.systems</span>
+      <div class="footer-links">
+        <a href="resume.html">Resume</a>
+        <a href="https://github.com/rillenahan1234" target="_blank" rel="noopener">GitHub</a>
+        <a href="mailto:ril.lenahan@gmail.com">ril.lenahan@gmail.com</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
