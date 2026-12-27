@@ -426,3 +426,63 @@ h3 {
 @media (max-width: 480px) {
   .repo-row { align-items: flex-start; flex-direction: column; }
 }
+
+.case-link {
+  color: var(--signal);
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.case-link:hover,
+.case-link:focus-visible {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.card > .case-link {
+  display: inline-block;
+  margin-top: 16px;
+}
+
+.case-shell {
+  max-width: 720px;
+}
+
+.case-study .hero {
+  padding-bottom: 28px;
+}
+
+.case-study h1 {
+  max-width: 24ch;
+}
+
+.case-study .lead {
+  margin-bottom: 0;
+}
+
+.case-section {
+  padding: 20px 0;
+  border-top: 1px solid var(--line);
+}
+
+.case-section p {
+  margin: 0;
+  color: #d6d7e2;
+}
+
+.case-section code {
+  font-family: var(--font-mono);
+  font-size: 0.9em;
+  overflow-wrap: anywhere;
+}
+
+.case-section p .case-link {
+  font-family: var(--font-mono);
+  font-size: 0.9em;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.case-section .hero-actions {
+  margin-top: 16px;
+}

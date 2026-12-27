@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Can a Retry Create a Second Ticket? | Riley Lenahan</title>
+  <meta name="description" content="A Playwright case study on retrying a ticket creation request after the server commits and the response drops.">
+  <link rel="canonical" href="https://rillenahan1234.github.io/lenahan-systems/cases/retry-idempotency.html">
+  <meta name="theme-color" content="#08080b">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <div class="shell case-shell">
+    <header class="topbar">
+      <a class="case-link" href="../index.html#playwright-harness">&larr; Back to portfolio</a>
+    </header>
+
+    <main>
+      <article class="case-study">
+        <header class="hero">
+          <p class="eyebrow">Playwright · REST API</p>
+          <h1>Can a Retry Create a Second Ticket?</h1>
+          <p class="lead">The server created a ticket, but the browser lost the response. To the operator, a successful write looked like a failed save.</p>
+        </header>
+
+        <section class="case-section">
+          <h2>The retry contract</h2>
+          <p>
+            The browser resends the same <code>Idempotency-Key</code> for an unchanged draft.
+            The API returns the original ticket on a matching replay. Reusing the key with a
+            different payload returns <code>409 Conflict</code>.
+          </p>
+        </section>
+
+        <section class="case-section">
+          <h2>Dropping the response after the write</h2>
+          <p>
+            Playwright forwards the create request, waits for <code>201 Created</code>, then aborts
+            the response before it reaches the page. The test checks that the error leaves the draft
+            intact. It retries the save, reloads the queue, and finds exactly one ticket with that title.
+          </p>
+        </section>
+
+        <section class="case-section">
+          <h2>Verification</h2>
+          <p><a class="case-link" href="https://github.com/rillenahan1234/playwright-e2e-api-harness/actions/runs/52100770492">35/35 checks passed</a>. CI runs 15 API checks and repeats 10 browser workflows at desktop and mobile sizes.</p>
+          <div class="hero-actions">
+            <a class="btn btn-quiet" href="https://github.com/rillenahan1234/playwright-e2e-api-harness">View repository &nearr;</a>
+            <a class="btn btn-quiet" href="https://github.com/rillenahan1234/playwright-e2e-api-harness/actions/workflows/ci.yml">Live CI &nearr;</a>
+          </div>
+        </section>
+      </article>
+    </main>
+  </div>
+</body>
+</html>

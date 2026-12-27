@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Why Is the Closing Balance $5 Short? | Riley Lenahan</title>
+  <meta name="description" content="A Python and SQLite case study on replay-safe billing imports and a $5.00 discrepancy in a synthetic ledger.">
+  <link rel="canonical" href="https://rillenahan1234.github.io/lenahan-systems/cases/billing-reconciliation.html">
+  <meta name="theme-color" content="#08080b">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <div class="shell case-shell">
+    <header class="topbar">
+      <a class="case-link" href="../index.html#billing-pipeline">&larr; Back to portfolio</a>
+    </header>
+
+    <main>
+      <article class="case-study">
+        <header class="hero">
+          <p class="eyebrow">Python · SQLite</p>
+          <h1>Why Is the Closing Balance $5 Short?</h1>
+          <p class="lead">Two synthetic billing exports contained 20 rows. The pipeline posted 12 charges totaling $380.00, quarantined eight rows, and flagged a $5.00 closing balance shortfall.</p>
+        </header>
+
+        <section class="case-section">
+          <h2>Exact amounts and safe replays</h2>
+          <p>
+            Binary floats can introduce rounding errors in money calculations. The importer parses USD
+            with <code>Decimal</code> and stores integer cents. It checks each file's SHA-256 digest
+            to skip exact replays, including renamed copies. Rejected rows carry machine-readable
+            quarantine codes such as <code>DUPLICATE_TXN</code> or <code>INVALID_AMOUNT</code>.
+          </p>
+        </section>
+
+        <section class="case-section">
+          <h2>Finding the shortfall</h2>
+          <p>
+            A SQL common table expression (CTE) uses <code>SUM() OVER</code> to add posted charges to
+            each account's opening balance. For Juniper Logistics, the expected closing balance was
+            $397.25 and the export reported $392.25.
+          </p>
+        </section>
+
+        <section class="case-section">
+          <h2>Verification</h2>
+          <p><a class="case-link" href="https://github.com/rillenahan1234/py-sql-ops-integrity-pipeline/actions/runs/52100766815">35/35 checks passed on Python 3.11 and 3.12</a>.</p>
+          <div class="hero-actions">
+            <a class="btn btn-quiet" href="https://github.com/rillenahan1234/py-sql-ops-integrity-pipeline">View repository &nearr;</a>
+            <a class="btn btn-quiet" href="https://github.com/rillenahan1234/py-sql-ops-integrity-pipeline/actions/workflows/ci.yml">Live CI &nearr;</a>
+          </div>
+        </section>
+      </article>
+    </main>
+  </div>
+</body>
+</html>

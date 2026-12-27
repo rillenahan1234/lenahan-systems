@@ -98,7 +98,7 @@
         </div>
 
         <div class="projects">
-          <article class="card">
+          <article class="card" id="playwright-harness">
             <div class="card-top">
               <div>
                 <p class="card-kicker">Playwright + TypeScript · Public Repo</p>
@@ -118,9 +118,10 @@
             <div class="tags">
               <span>Playwright</span><span>TypeScript</span><span>REST API</span><span>POM</span><span>GitHub Actions</span>
             </div>
+            <a class="case-link" href="cases/retry-idempotency.html">Read 60s case study &rarr;</a>
           </article>
 
-          <article class="card">
+          <article class="card" id="billing-pipeline">
             <div class="card-top">
               <div>
                 <p class="card-kicker">Python + SQL · Public Repo</p>
@@ -135,11 +136,12 @@
             <ul class="bullets">
               <li>Validates currency with Decimal (no float rounding bugs), routes invalid rows to a quarantine table with machine-readable reason codes, and prevents duplicate charges on file replay.</li>
               <li>Across two synthetic billing feeds (20 rows), posts 12 valid charges ($380.00), quarantines 8 malformed/duplicate rows, and flags a $5.00 account balance shortfall automatically.</li>
-              <li>Verified across Python 3.11 and 3.12 with 35 pytest tests, Ruff lint, and GitHub Actions CI.</li>
+              <li>Passes 35 pytest checks on each of Python 3.11 and 3.12 in GitHub Actions CI.</li>
             </ul>
             <div class="tags">
               <span>Python</span><span>SQL / SQLite</span><span>pytest</span><span>Decimal</span><span>SHA-256</span><span>GitHub Actions</span>
             </div>
+            <a class="case-link" href="cases/billing-reconciliation.html">Read 60s case study &rarr;</a>
           </article>
 
           <article class="card">
@@ -163,17 +165,16 @@
             </div>
           </article>
 
-          <article class="card">
+          <article class="card" id="coachos">
             <div class="card-top">
               <div>
                 <p class="card-kicker">Client Web App · Sanitized Architecture Repo</p>
                 <h3><a href="https://github.com/rillenahan1234/coachos-architecture-showcase" target="_blank" rel="noopener">CoachOS: Replacing a 4-Tab Spreadsheet with PostgreSQL &nearr;</a></h3>
               </div>
-              <span class="pill">20 clients · 26 RLS tests</span>
+              <span class="pill">20 clients · 26 CI checks</span>
             </div>
             <p class="card-desc">
-              Built and maintain a client web platform, moving check-ins, program delivery,
-              progress tracking, and messaging out of four Google Sheets tabs into separate role-based views.
+              Built a client web platform that moved the roster, programs, check-ins, and billing out of four Google Sheets tabs into PostgreSQL.
             </p>
             <ul class="bullets">
               <li>Mapped spreadsheet lookups (VLOOKUP, SUMIF, validation rules) into PostgreSQL tables on Supabase with Row-Level Security (RLS) isolation verified in CI.</li>
@@ -182,6 +183,7 @@
             <div class="tags">
               <span>React</span><span>TypeScript</span><span>Vite</span><span>Supabase / PostgreSQL</span><span>Stripe</span><span>Cloudflare R2</span><span>Vercel</span>
             </div>
+            <a class="case-link" href="cases/postgres-rls-migration.html">Read 60s case study &rarr;</a>
           </article>
 
           <article class="card">
