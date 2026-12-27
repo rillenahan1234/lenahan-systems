@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 440" fill="none">
+  <defs>
+    <pattern id="grid" width="68" height="34" patternUnits="userSpaceOnUse" x="28" y="0">
+      <path d="M0 0 68 34M0 34 68 0" stroke="#a89bf9" stroke-opacity=".15" stroke-width=".75"/>
+    </pattern>
+    <radialGradient id="field">
+      <stop offset=".32" stop-color="white"/>
+      <stop offset="1" stop-color="white" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="fade"><ellipse cx="300" cy="229" rx="300" ry="207" fill="url(#field)"/></mask>
+    <radialGradient id="light">
+      <stop stop-color="#9881ff" stop-opacity=".6"/>
+      <stop offset="1" stop-color="#7961ff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="edge">
+      <stop stop-color="#b1abf6"/>
+      <stop offset=".05" stop-color="#443b75"/>
+      <stop offset=".31" stop-color="#242039"/>
+      <stop offset=".46" stop-color="#564b8d"/>
+      <stop offset=".5" stop-color="#9181dc"/>
+      <stop offset=".54" stop-color="#3c3557"/>
+      <stop offset=".85" stop-color="#171528"/>
+      <stop offset=".98" stop-color="#4f447e"/>
+      <stop offset="1" stop-color="#b6aafc"/>
+    </linearGradient>
+    <linearGradient id="base" x2=".15" y2="1">
+      <stop stop-color="#1c1a34"/>
+      <stop offset=".52" stop-color="#3e365d"/>
+      <stop offset=".83" stop-color="#242039"/>
+      <stop offset="1" stop-color="#161425"/>
+    </linearGradient>
+    <linearGradient id="glass" x1=".04" y1="0" x2=".9" y2=".8">
+      <stop stop-color="#b8affe" stop-opacity=".66"/>
+      <stop offset=".38" stop-color="#6055a6" stop-opacity=".85"/>
+      <stop offset=".68" stop-color="#8872ff" stop-opacity=".87"/>
+      <stop offset=".93" stop-color="#c8bfff" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#9280f0" stop-opacity=".74"/>
+    </linearGradient>
+    <linearGradient id="rim">
+      <stop stop-color="#fbfaff"/>
+      <stop offset=".18" stop-color="#a096ee"/>
+      <stop offset=".46" stop-color="#c1b6ff"/>
+      <stop offset=".5" stop-color="white"/>
+      <stop offset=".66" stop-color="#9584ef"/>
+      <stop offset=".87" stop-color="#6555a2"/>
+      <stop offset="1" stop-color="#edebff"/>
+    </linearGradient>
+    <linearGradient id="core">
+      <stop stop-color="#f8f4ff"/>
+      <stop offset=".06" stop-color="#c9baff"/>
+      <stop offset=".27" stop-color="#7952fc"/>
+      <stop offset=".48" stop-color="#b69eff"/>
+      <stop offset=".5" stop-color="#fff"/>
+      <stop offset=".54" stop-color="#9982ff"/>
+      <stop offset=".8" stop-color="#6b48ff"/>
+      <stop offset="1" stop-color="#e9e2ff"/>
+    </linearGradient>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+    <path id="plate" d="M277 67Q300 55.5 323 67L451 131Q474 142.5 451 154L323 218Q300 229.5 277 218L149 154Q126 142.5 149 131Z"/>
+    <path id="lip" d="M137.5 142.5Q137.5 148.25 149 154L277 218Q300 229.5 323 218L451 154Q462.5 148.25 462.5 142.5V159Q462.5 164.75 451 170.5L323 234.5Q300 246 277 234.5L149 170.5Q137.5 164.75 137.5 159Z"/>
+    <path id="seam" d="M137.5 142.5Q137.5 148.25 149 154L277 218Q300 229.5 323 218L451 154Q462.5 148.25 462.5 142.5"/>
+    <path id="bus" d="M300 287 119 196V148L38 107M169 283 107 252H66L9 224M255 317 151 369 110 369 35 406M150 208 57 161V125L19 106M213 267 66 340V370M162 241 39 302M300 108 151 34"/>
+    <g id="pin">
+      <circle r="9" fill="url(#light)"/>
+      <circle r="2.25" fill="#ded8ff"/>
+    </g>
+    <path id="check" d="m235 139 50 25 87-44" stroke-linecap="round" stroke-linejoin="round" stroke-width="21" transform="matrix(1 0 0 .84 0 22)"/>
+  </defs>
+
+  <g mask="url(#fade)">
+    <path fill="url(#grid)" d="M0 0h600v440H0z"/>
+    <g stroke="#887abf" stroke-opacity=".65">
+      <use href="#bus"/>
+      <use href="#bus" transform="translate(600 15) scale(-1 1)"/>
+    </g>
+  </g>
+  <g fill="#79739e">
+    <circle cx="119" cy="148" r="2"/><circle cx="66" cy="340" r="2"/>
+    <circle cx="151" cy="369" r="2"/><circle cx="534" cy="267" r="2"/>
+    <circle cx="481" cy="163" r="2"/><circle cx="449" cy="384" r="2"/>
+  </g>
+  <g stroke="#716692" stroke-width="1.2">
+    <path d="M93 198h8m-4-4v8M496 338h8m-4-4v8M410 79h8m-4-4v8M215 331h8m-4-4v8M197 77h8m-4-4v8"/>
+  </g>
+  <use href="#pin" x="113" y="317"/><use href="#pin" x="481" y="211"/>
+  <use href="#pin" x="502" y="98"/><use href="#pin" x="119" y="196"/>
+  <ellipse cx="300" cy="261" rx="223" ry="164" fill="url(#light)" opacity=".45"/>
+
+  <g transform="translate(0 136)">
+    <use href="#lip" fill="url(#edge)" stroke="#77709b" stroke-width=".85"/>
+    <use href="#plate" fill="url(#base)" stroke="url(#rim)"/>
+    <use href="#seam" y="8" stroke="#121121" opacity=".75"/>
+    <use href="#seam" y="15" stroke="url(#rim)" opacity=".6"/>
+    <use href="#plate" fill="url(#light)"/>
+    <path d="m163 167 12 6m5 2.5 5 2.5m5 2.5 5 2.5" stroke="#c1b8fc" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+  <g stroke="#b5a7ff" stroke-dasharray="2 5">
+    <path d="M138 151v122M462 151v122M300 225v128M196 183v119M404 183v119"/>
+  </g>
+  <g transform="translate(0 68)">
+    <use href="#lip" fill="url(#core)" filter="url(#soft)"/>
+    <use href="#lip" fill="url(#core)" stroke="url(#rim)"/>
+    <use href="#plate" fill="#7666eb" fill-opacity=".55" stroke="url(#rim)" stroke-width="1.25"/>
+    <use href="#plate" fill="url(#grid)"/>
+    <use href="#seam" y="15" stroke="#e9ddff" stroke-width="1.25"/>
+    <use href="#seam" y="5" stroke="#fbfaff" stroke-width=".75"/>
+    <use href="#seam" stroke="white" stroke-width="3" filter="url(#soft)"/>
+  </g>
+
+  <use href="#lip" fill="url(#edge)" stroke="url(#rim)"/>
+  <use href="#seam" y="12" stroke="#b5a4ff" opacity=".45"/>
+  <use href="#plate" fill="url(#base)"/>
+  <use href="#plate" fill="url(#glass)" stroke="url(#rim)" stroke-width="1.6"/>
+  <use href="#plate" fill="url(#grid)"/>
+  <use href="#plate" transform="translate(24 11.4) scale(.92)" stroke="#ebe8ff" stroke-opacity=".35"/>
+  <use href="#seam" stroke="#fff" stroke-width="1.4"/>
+  <use href="#check" stroke="#241584" opacity=".55" y="7" filter="url(#soft)"/>
+  <use href="#check" stroke="#d3c9ff" y="3"/>
+  <use href="#check" stroke="#fff"/>
+  <use href="#pin" x="300" y="224"/>
+</svg>

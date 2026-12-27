@@ -3,265 +3,310 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Riley Lenahan | QA Automation and Technical Operations</title>
-  <meta name="description" content="Riley Lenahan tests browser workflows with Playwright, reconciles operational data imports with Python and SQL, and builds internal web tools.">
+  <title>Riley Lenahan | QA Automation &amp; Technical Operations</title>
+  <meta name="description" content="Explore Riley Lenahan's Playwright and REST API tests, Python and SQL billing audits, PostgreSQL migrations and market data checks.">
   <link rel="canonical" href="https://rillenahan1234.github.io/lenahan-systems/">
   <meta name="theme-color" content="#08080b">
+  <link rel="icon" href="stack.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
 </head>
-<body>
-  <div class="shell">
-    <header class="topbar">
-      <a class="brand" href="#top" aria-label="Riley Lenahan home">
-        <span class="brand-mark" aria-hidden="true"></span>
-        <span>Riley Lenahan</span>
-      </a>
-      <nav class="nav" aria-label="Primary">
+<body id="top">
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="layers" viewBox="0 0 24 24">
+      <path fill="currentColor" stroke="none" d="M1 6.5 12 1l11 5.5L12 12zM1 12l3.1-1.55L12 14.4l7.9-3.95L23 12l-11 5.5zM1 17.5l3.1-1.55L12 19.9l7.9-3.95 3.1 1.55L12 23z"/>
+    </symbol>
+    <symbol id="search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></symbol>
+    <symbol id="file" viewBox="0 0 24 24"><path d="M5 4q0-2 2-2h7l5 5v13q0 2-2 2H7q-2 0-2-2zM13 2v6h6M9 12h6m-6 4h6"/></symbol>
+    <symbol id="copy" viewBox="0 0 24 24"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M15 5q0-2-2-2H5q-2 0-2 2v8q0 2 2 2"/></symbol>
+    <symbol id="github" viewBox="0 0 24 24">
+      <path stroke="none" fill="currentColor" d="M12 .9a11.3 11.3 0 0 0-3.57 22c.56.1.77-.24.77-.54v-2.1c-3.15.68-3.81-1.34-3.81-1.34-.51-1.31-1.26-1.66-1.26-1.66-1.03-.7.08-.68.08-.68 1.13.08 1.73 1.16 1.73 1.16 1.01 1.73 2.65 1.23 3.3.94.11-.73.4-1.23.72-1.51-2.51-.29-5.15-1.26-5.15-5.59 0-1.23.44-2.24 1.16-3.03-.12-.29-.51-1.43.11-2.99 0 0 .95-.3 3.11 1.16A10.8 10.8 0 0 1 12 6.34c.96 0 1.92.13 2.83.38 2.16-1.46 3.11-1.16 3.11-1.16.62 1.56.23 2.7.11 2.99.72.79 1.16 1.8 1.16 3.03 0 4.34-2.65 5.3-5.17 5.58.4.35.76 1.04.76 2.1v3.1c0 .3.21.65.78.54A11.3 11.3 0 0 0 12 .9Z"/>
+    </symbol>
+    <symbol id="pass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8.5 12 2.4 2.5 4.8-5"/></symbol>
+    <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="next" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="retry" viewBox="0 0 24 24"><path d="M3 10a9 9 0 1 1 1.7 7M3 4v6h6M12 7v5l3 2"/></symbol>
+    <symbol id="ledger" viewBox="0 0 24 24"><path d="M5 3h14v19l-3.5-2-3.5 2-3.5-2L5 22zM9 8h6M9 12h6"/></symbol>
+    <symbol id="tape" viewBox="0 0 24 24"><path d="M2 13h5l3-9 4 16 3-9h5"/></symbol>
+    <symbol id="play" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M5 4q0-2 2-1l14 8q1.5 1 0 2L7 21q-2 1-2-1Z"/></symbol>
+    <symbol id="terminal" viewBox="0 0 24 24"><path d="m4 5 7 7-7 7m9 0h7"/></symbol>
+    <symbol id="database" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14a8 3 0 0 0 16 0V5M4 12a8 3 0 0 0 16 0"/></symbol>
+    <symbol id="windows" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M9 9v11"/></symbol>
+    <symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="lock" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M7 10V7a5 5 0 0 1 10 0v3m-5 4v3"/></symbol>
+    <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></symbol>
+  </svg>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="site-header">
+    <div class="shell topbar">
+      <a class="brand" href="#top"><svg aria-hidden="true"><use href="#layers"/></svg>Riley Lenahan</a>
+      <nav aria-label="Primary">
+        <a href="#demos">Playground</a>
         <a href="#repositories">Repositories</a>
         <a href="#work">Systems</a>
         <a href="#capabilities">Capabilities</a>
-        <a href="resume.html">Resume</a>
-        <a class="btn btn-quiet" href="mailto:ril.lenahan@gmail.com">Contact</a>
       </nav>
-    </header>
+      <button class="quick" type="button" data-menu aria-haspopup="dialog" aria-label="Quick jump">
+        <svg aria-hidden="true"><use href="#search"/></svg><span>Quick jump</span><kbd data-keys>⌘K</kbd>
+      </button>
+    </div>
+  </header>
 
-    <main id="top">
-      <section class="hero">
-        <p class="eyebrow">Mesa, AZ · Remote &amp; Async</p>
-        <h1>I test browser workflows and reconcile data imports.</h1>
-        <p class="lead">
-          QA Automation and Technical Operations. I build Playwright End-to-End (E2E) and REST API test harnesses,
-          Python and SQL operational audit pipelines, and React/PostgreSQL internal tools that replace fragile spreadsheets.
-        </p>
+  <main id="main" class="shell">
+    <section class="hero" aria-labelledby="headline">
+      <img class="art" src="stack.svg" alt="" width="600" height="440" fetchpriority="high">
+      <div class="intro">
+        <p class="availability"><span>Available</span> · Mesa, AZ · Remote &amp; Async</p>
+        <h1 id="headline">QA Automation <span>&amp;</span><br> Technical Operations<span>.</span></h1>
+        <p class="lead">I test browsers and APIs with Playwright, audit billing data with Python and SQL, and turn spreadsheets into internal tools.</p>
         <div class="hero-actions">
-          <a class="btn btn-primary" href="resume.html">View Resume</a>
-          <a class="btn btn-quiet" href="https://github.com/rillenahan1234" target="_blank" rel="noopener">GitHub</a>
-          <a class="btn btn-quiet" href="mailto:ril.lenahan@gmail.com">ril.lenahan@gmail.com</a>
+          <a class="btn btn-primary" href="resume.html"><svg aria-hidden="true"><use href="#file"/></svg>View Resume</a>
+          <button class="btn btn-quiet" type="button" id="copy-email"><svg aria-hidden="true"><use href="#copy"/></svg><span>Copy Email</span></button>
+          <a class="btn btn-quiet" href="https://github.com/rillenahan1234"><svg aria-hidden="true"><use href="#github"/></svg>GitHub</a>
+          <button class="btn menu-btn" type="button" data-menu aria-haspopup="dialog"><kbd data-keys>⌘K</kbd> Menu</button>
         </div>
-
-        <dl class="metrics">
-          <div>
-            <dt>Playwright Demo</dt>
-            <dd>35 / 35 pass</dd>
-          </div>
-          <div>
-            <dt>SQL Ops Pipeline</dt>
-            <dd>35 / 35 pass</dd>
-          </div>
-          <div>
-            <dt>Swift Core Suite</dt>
-            <dd>125 pass · 0 fail</dd>
-          </div>
-          <div>
-            <dt>Live Client App</dt>
-            <dd>CoachOS · 20 clients</dd>
-          </div>
-        </dl>
-      </section>
-
-      <section id="repositories" class="section">
-        <div class="section-head">
-          <h2>Verified Public Repositories</h2>
-          <p class="muted">214 tests passed across five suites in GitHub Actions on December 27, 2026. Badges show current workflow status.</p>
-        </div>
-        <div class="repo-list">
-          <article class="repo-row">
-            <div><h3><a href="https://github.com/rillenahan1234/playwright-e2e-api-harness">Playwright E2E &amp; REST API Harness &nearr;</a></h3><p>35 tests · Browser and API flows, isolated workspaces, fault injection, and retries.</p></div>
-            <a class="ci-link" href="https://github.com/rillenahan1234/playwright-e2e-api-harness/actions" aria-label="View Playwright harness GitHub Actions"><img src="https://github.com/rillenahan1234/playwright-e2e-api-harness/actions/workflows/ci.yml/badge.svg?branch=main" alt="Playwright CI status"></a>
-          </article>
-          <article class="repo-row">
-            <div><h3><a href="https://github.com/rillenahan1234/py-sql-ops-integrity-pipeline">Python + SQL Ops Integrity Pipeline &nearr;</a></h3><p>35 tests · Replay protection, quarantine audits, and SQLite ledger reconciliation.</p></div>
-            <a class="ci-link" href="https://github.com/rillenahan1234/py-sql-ops-integrity-pipeline/actions" aria-label="View ops pipeline GitHub Actions"><img src="https://github.com/rillenahan1234/py-sql-ops-integrity-pipeline/actions/workflows/ci.yml/badge.svg?branch=main" alt="Ops pipeline CI status"></a>
-          </article>
-          <article class="repo-row">
-            <div><h3><a href="https://github.com/rillenahan1234/coachos-architecture-showcase">CoachOS PostgreSQL RLS &amp; Webhook Showcase &nearr;</a></h3><p>26 tests · Tenant isolation, check-in constraints, and Stripe event replay against PostgreSQL 16.</p></div>
-            <a class="ci-link" href="https://github.com/rillenahan1234/coachos-architecture-showcase/actions" aria-label="View CoachOS showcase GitHub Actions"><img src="https://github.com/rillenahan1234/coachos-architecture-showcase/actions/workflows/ci.yml/badge.svg?branch=main" alt="CoachOS showcase CI status"></a>
-          </article>
-          <article class="repo-row">
-            <div><h3><a href="https://github.com/rillenahan1234/market-tape-qa-fixture">Financial Market-Tape QA &amp; DST Fixture &nearr;</a></h3><p>35 tests · Time zones, early close, trade corrections, and Decimal VWAP.</p></div>
-            <a class="ci-link" href="https://github.com/rillenahan1234/market-tape-qa-fixture/actions" aria-label="View market-tape fixture GitHub Actions"><img src="https://github.com/rillenahan1234/market-tape-qa-fixture/actions/workflows/ci.yml/badge.svg?branch=main" alt="Market-tape fixture CI status"></a>
-          </article>
-          <article class="repo-row">
-            <div><h3><a href="https://github.com/rillenahan1234/market-scanner-evening-demo">Market-Scanner Evening Report Demo &nearr;</a></h3><p>83 tests · Deterministic Decimal screener, feed quarantine ledger, and Phoenix/NY session reports.</p></div>
-            <a class="ci-link" href="https://github.com/rillenahan1234/market-scanner-evening-demo/actions" aria-label="View market-scanner demo GitHub Actions"><img src="https://github.com/rillenahan1234/market-scanner-evening-demo/actions/workflows/ci.yml/badge.svg?branch=main" alt="Market-scanner demo CI status"></a>
-          </article>
-        </div>
-      </section>
-
-      <section id="work" class="section">
-        <div class="section-head">
-          <h2>Shipped Systems &amp; Public Verification Samples</h2>
-          <p class="muted">Real client software alongside runnable Playwright and Python/SQL verification repos.</p>
-        </div>
-
-        <div class="projects">
-          <article class="card" id="playwright-harness">
-            <div class="card-top">
-              <div>
-                <p class="card-kicker">Playwright + TypeScript · Public Repo</p>
-                <h3><a href="https://github.com/rillenahan1234/playwright-e2e-api-harness" target="_blank" rel="noopener">Can a Retry Create a Second Ticket? (E2E &amp; API Harness) &nearr;</a></h3>
-              </div>
-              <span class="pill">35 passed · 0 flaky</span>
-            </div>
-            <p class="card-desc">
-              Self-contained ticket dashboard and REST API test harness verifying idempotent retries after dropped
-              responses, Page Object Model (POM) locators, fault injection, and mobile/desktop layouts.
-            </p>
-            <ul class="bullets">
-              <li>15 REST API contract checks plus 10 browser scenarios verified at 1440x900 desktop and 390x844 mobile with zero horizontal overflow.</li>
-              <li>Simulates a successful server write followed by a dropped network reply to confirm retrying and reloading leaves one ticket, not a duplicate.</li>
-              <li>Runs in GitHub Actions CI with isolated per-test workspaces and publishable HTML reports and traces.</li>
-            </ul>
-            <div class="tags">
-              <span>Playwright</span><span>TypeScript</span><span>REST API</span><span>POM</span><span>GitHub Actions</span>
-            </div>
-            <a class="case-link" href="cases/retry-idempotency.html">Read 60s case study &rarr;</a>
-          </article>
-
-          <article class="card" id="billing-pipeline">
-            <div class="card-top">
-              <div>
-                <p class="card-kicker">Python + SQL · Public Repo</p>
-                <h3><a href="https://github.com/rillenahan1234/py-sql-ops-integrity-pipeline" target="_blank" rel="noopener">Why Is the Closing Balance $5 Short? (Ops Integrity Pipeline) &nearr;</a></h3>
-              </div>
-              <span class="pill">35 pytest · stdlib</span>
-            </div>
-            <p class="card-desc">
-              Idempotent CSV-to-SQL operational ingestion and reconciliation pipeline with SHA-256 batch tracking,
-              explicit row quarantine codes, and SQL CTE/window-function anomaly audits.
-            </p>
-            <ul class="bullets">
-              <li>Validates currency with Decimal (no float rounding bugs), routes invalid rows to a quarantine table with machine-readable reason codes, and prevents duplicate charges on file replay.</li>
-              <li>Across two synthetic billing feeds (20 rows), posts 12 valid charges ($380.00), quarantines 8 malformed/duplicate rows, and flags a $5.00 account balance shortfall automatically.</li>
-              <li>Passes 35 pytest checks on each of Python 3.11 and 3.12 in GitHub Actions CI.</li>
-            </ul>
-            <div class="tags">
-              <span>Python</span><span>SQL / SQLite</span><span>pytest</span><span>Decimal</span><span>SHA-256</span><span>GitHub Actions</span>
-            </div>
-            <a class="case-link" href="cases/billing-reconciliation.html">Read 60s case study &rarr;</a>
-          </article>
-
-          <article class="card">
-            <div class="card-top">
-              <div>
-                <p class="card-kicker">Financial Data QA · Public Repo</p>
-                <h3><a href="https://github.com/rillenahan1234/market-tape-qa-fixture" target="_blank" rel="noopener">Market-Tape Replay, DST &amp; Decimal VWAP Verification &nearr;</a></h3>
-              </div>
-              <span class="pill">35 pytest · zero deps</span>
-            </div>
-            <p class="card-desc">
-              Synthetic financial market-tape QA harness testing duplicate event replays, same-millisecond distinct
-              prints, late cancels/corrections, and EST/EDT/Phoenix session boundaries.
-            </p>
-            <ul class="bullets">
-              <li>Proves why timestamp deduplication silently drops real print volume when two trades share an identical millisecond timestamp.</li>
-              <li>Verifies exact Decimal OHLCV and VWAP aggregation across regular sessions and 1:00 PM ET early-close boundaries (35 pytest cases across Python 3.11 and 3.12).</li>
-            </ul>
-            <div class="tags">
-              <span>Python</span><span>Decimal</span><span>ZoneInfo / DST</span><span>pytest</span><span>GitHub Actions</span>
-            </div>
-          </article>
-
-          <article class="card" id="coachos">
-            <div class="card-top">
-              <div>
-                <p class="card-kicker">Client Web App · Sanitized Architecture Repo</p>
-                <h3><a href="https://github.com/rillenahan1234/coachos-architecture-showcase" target="_blank" rel="noopener">CoachOS: Replacing a 4-Tab Spreadsheet with PostgreSQL &nearr;</a></h3>
-              </div>
-              <span class="pill">20 clients · 26 CI checks</span>
-            </div>
-            <p class="card-desc">
-              Built a client web platform that moved the roster, programs, check-ins, and billing out of four Google Sheets tabs into PostgreSQL.
-            </p>
-            <ul class="bullets">
-              <li>Mapped spreadsheet lookups (VLOOKUP, SUMIF, validation rules) into PostgreSQL tables on Supabase with Row-Level Security (RLS) isolation verified in CI.</li>
-              <li>Connected Stripe billing (with unique event-ID idempotency), Cloudflare R2 uploads, and Vercel deployments while handling bug triage and weekly client checks.</li>
-            </ul>
-            <div class="tags">
-              <span>React</span><span>TypeScript</span><span>Vite</span><span>Supabase / PostgreSQL</span><span>Stripe</span><span>Cloudflare R2</span><span>Vercel</span>
-            </div>
-            <a class="case-link" href="cases/postgres-rls-migration.html">Read 60s case study &rarr;</a>
-          </article>
-
-          <article class="card">
-            <div class="card-top">
-              <div>
-                <p class="card-kicker">Desktop + iOS App · Automated Testing</p>
-                <h3>Milemark: Local-First Windows &amp; iOS Tracking App</h3>
-              </div>
-              <span class="pill">125 Swift tests</span>
-            </div>
-            <p class="card-desc">
-              Personal Windows desktop (Python/pywebview/React) and iOS (SwiftUI) tracking app with Windows DPAPI local
-              storage, LAN daily-log sync, and automated regression checks.
-            </p>
-            <ul class="bullets">
-              <li>Swift core test suite verifies older saved-data decoding, tied word timestamps, and reading sessions crossing midnight (125 passed, 2 optional media cases skipped, 0 failed).</li>
-              <li>Desktop Node, pytest, and multi-viewport Playwright smoke scripts check restored UI state, schema validation, and batch audio-text duration/archive integrity before file swaps.</li>
-            </ul>
-            <div class="tags">
-              <span>Python</span><span>Playwright</span><span>pytest</span><span>React</span><span>SwiftUI / XCTest</span>
-            </div>
-          </article>
-        </div>
-      </section>
-
-      <section id="capabilities" class="section">
-        <div class="section-head">
-          <h2>How I Help Teams</h2>
-          <p class="muted">Available for remote QA Automation and Technical Operations roles.</p>
-        </div>
-
-        <div class="grid-3">
-          <div class="card compact">
-            <p class="card-kicker">01 · Quality Engineering</p>
-            <h3>QA &amp; E2E Automation</h3>
-            <p class="muted">
-              Playwright browser and REST API suites, pytest schema checks, flaky test isolation, and clear reproduction steps that keep regressions out of production.
-            </p>
-          </div>
-
-          <div class="card compact">
-            <p class="card-kicker">02 · Operations Engineering</p>
-            <h3>Technical &amp; Data Ops</h3>
-            <p class="muted">
-              Python and SQL data imports, balance reconciliation, spreadsheet-to-PostgreSQL migrations, Salesforce ticket handling, and operational runbooks.
-            </p>
-          </div>
-
-          <div class="card compact">
-            <p class="card-kicker">03 · Internal Tools</p>
-            <h3>Workflow Replacement</h3>
-            <p class="muted">
-              Turning fragile multi-tab spreadsheets and repetitive copy-paste steps into clean, tested internal web tools backed by relational databases.
-            </p>
-          </div>
-        </div>
-      </section>
-
-      <section class="section cta-band">
-        <div>
-          <h2>Hiring for Remote QA Automation or Technical Ops?</h2>
-          <p class="muted">Send the role description, core hours, and release cadence by email. I reply directly.</p>
-        </div>
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="mailto:ril.lenahan@gmail.com">Email Riley</a>
-          <a class="btn btn-quiet" href="resume.html">Open Resume</a>
-        </div>
-      </section>
-    </main>
-
-    <footer class="footer">
-      <span>&copy; 2026 Riley Lenahan</span>
-      <div class="footer-links">
-        <a href="resume.html">Resume</a>
-        <a href="https://github.com/rillenahan1234" target="_blank" rel="noopener">GitHub</a>
-        <a href="mailto:ril.lenahan@gmail.com">ril.lenahan@gmail.com</a>
       </div>
-    </footer>
-  </div>
+    </section>
+
+    <section class="metrics" aria-label="Verified GitHub Actions results, December 27, 2026">
+      <a href="#repositories">
+        <strong>214</strong><svg aria-hidden="true"><use href="#pass"/></svg>
+        <span>Public CI tests passing</span><small>Across 5 repositories</small>
+      </a>
+      <a href="https://github.com/rillenahan1234/playwright-e2e-api-harness/actions/runs/52100770492">
+        <strong>35<span>/35</span></strong><svg aria-hidden="true"><use href="#pass"/></svg>
+        <span>Playwright E2E / API</span><small>Desktop, mobile &amp; REST</small>
+      </a>
+      <a href="https://github.com/rillenahan1234/coachos-architecture-showcase/actions/runs/52100763469">
+        <strong>26<span>/26</span></strong><svg aria-hidden="true"><use href="#pass"/></svg>
+        <span>PostgreSQL 16 RLS</span><small>Tenant isolation &amp; webhooks</small>
+      </a>
+      <a href="https://github.com/rillenahan1234/market-scanner-evening-demo/actions/runs/52101882955">
+        <strong>83<span>/83</span></strong><svg aria-hidden="true"><use href="#pass"/></svg>
+        <span>Deterministic scanner</span><small>Python 3.11 / 3.12</small>
+      </a>
+    </section>
+
+    <section class="section" id="demos" aria-labelledby="demo-heading">
+      <h2 id="demo-heading">Inspect the engineering</h2>
+      <div class="lab">
+        <div role="tablist" aria-label="Interactive demos" class="tabs">
+          <button type="button" role="tab" aria-selected="true" id="retry-tab" aria-controls="retry-panel"><svg aria-hidden="true"><use href="#retry"/></svg>Retry simulator</button>
+          <button type="button" role="tab" aria-selected="false" tabindex="-1" id="billing-tab" aria-controls="billing-panel"><svg aria-hidden="true"><use href="#ledger"/></svg>Billing audit</button>
+          <button type="button" role="tab" aria-selected="false" tabindex="-1" id="market-tab" aria-controls="market-panel"><svg aria-hidden="true"><use href="#tape"/></svg>Market clock</button>
+        </div>
+
+        <div role="tabpanel" id="retry-panel" aria-labelledby="retry-tab">
+          <div class="brief">
+            <h3>Can a retry create a second ticket?</h3>
+            <p>Drop the response after the server saves a ticket. Watch what happens when the browser retries with the same idempotency key.</p>
+            <button class="btn run" type="button" id="fire"><svg aria-hidden="true"><use href="#play"/></svg>Fire Request (Drop Network Reply)</button>
+            <div class="links">
+              <a href="cases/retry-idempotency.html">60s case study <svg aria-hidden="true"><use href="#next"/></svg></a>
+              <a href="https://github.com/rillenahan1234/playwright-e2e-api-harness">Repository <svg aria-hidden="true"><use href="#out"/></svg></a>
+            </div>
+          </div>
+          <div class="console">
+            <div class="console-head"><svg aria-hidden="true"><use href="#terminal"/></svg>Request trace <span id="run-status" role="status">Sample</span></div>
+            <ol id="trace" class="trace">
+              <li>Client sends POST /tickets <code>Idempotency-Key: req_8f2a</code></li>
+              <li>Server commits Ticket #1042 <code>201 Created</code></li>
+              <li class="warning">Network reply dropped</li>
+              <li>Client retries same key <code>req_8f2a</code></li>
+              <li class="success">Server replays 200 OK <code>Total tickets = 1, Duplicates = 0</code></li>
+            </ol>
+            <p class="note">Browser simulation · The test harness uses <code>/api/items</code>.</p>
+          </div>
+        </div>
+
+        <div role="tabpanel" id="billing-panel" aria-labelledby="billing-tab" hidden>
+          <div class="brief">
+            <h3>Why is the closing balance $5 short?</h3>
+            <p>Import two sample CSVs, then replay the second file. The pipeline converts Decimal amounts to integer cents. Its SHA-256 replay lock skips files it has already seen.</p>
+            <div class="switch" role="group" aria-label="Billing feed">
+              <button type="button" aria-pressed="true" data-day="1">Day 1 Feed</button>
+              <button type="button" aria-pressed="false" data-day="2">Day 2 Replay</button>
+            </div>
+            <div class="links">
+              <a href="cases/billing-reconciliation.html">60s case study <svg aria-hidden="true"><use href="#next"/></svg></a>
+              <a href="https://github.com/rillenahan1234/py-sql-ops-integrity-pipeline">Repository <svg aria-hidden="true"><use href="#out"/></svg></a>
+            </div>
+          </div>
+          <div class="console">
+            <div class="console-head"><svg aria-hidden="true"><use href="#database"/></svg>Billing ledger <span id="row-count"></span></div>
+            <div class="output" aria-live="polite" aria-atomic="true">
+              <p id="ledger-total" class="readout"></p>
+              <p id="account"></p>
+              <p id="digest"><svg aria-hidden="true"><use href="#lock"/></svg><span></span></p>
+            </div>
+            <details open>
+              <summary>Quarantine examples</summary>
+              <table>
+                <thead><tr><th>Row</th><th>Demo reason</th><th>Importer code</th></tr></thead>
+                <tbody>
+                  <tr><td>TX-001</td><td>DUPLICATE_ID</td><td>DUPLICATE_TXN</td></tr>
+                  <tr><td>TX-006</td><td>NEGATIVE_AMOUNT</td><td>INVALID_AMOUNT</td></tr>
+                  <tr><td>TX-008</td><td>MISSING_ACCOUNT</td><td>MISSING_ACCOUNT</td></tr>
+                </tbody>
+              </table>
+            </details>
+          </div>
+        </div>
+
+        <div role="tabpanel" id="market-panel" aria-labelledby="market-tab" hidden>
+          <div class="brief">
+            <h3>Two trades, one millisecond.</h3>
+            <p>At the open, two distinct trades share a timestamp. The first also arrives twice. Change the deduplication rule to see what survives the replay.</p>
+            <div class="switch" role="group" aria-label="Deduplication key">
+              <button type="button" aria-pressed="false" data-key="time">Timestamp</button>
+              <button type="button" aria-pressed="true" data-key="id">Sequence ID</button>
+            </div>
+            <div class="links">
+              <a href="https://github.com/rillenahan1234/market-tape-qa-fixture">Tape fixture <svg aria-hidden="true"><use href="#out"/></svg></a>
+              <a href="https://github.com/rillenahan1234/market-scanner-evening-demo">Scanner <svg aria-hidden="true"><use href="#out"/></svg></a>
+            </div>
+          </div>
+          <div class="console">
+            <div class="console-head"><svg aria-hidden="true"><use href="#clock"/></svg>NYSE regular hours <span>Live clocks</span></div>
+            <div class="clocks">
+              <div>Phoenix <span>· No DST</span><b id="phx-time"></b><small id="phx-hours"></small></div>
+              <div>New York<b id="ny-time"></b><small>09:30 to 16:00</small></div>
+            </div>
+            <p class="note">Open to close on a regular trading day. Excludes holidays and early closes.</p>
+            <div class="output" aria-live="polite">
+              <p id="trades" class="readout"></p>
+              <p id="trade-result"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="repositories" aria-labelledby="repos-heading">
+      <h2 id="repos-heading">Verified public repositories</h2>
+      <p class="subtitle">214 tests passed across five suites on <time datetime="2026-12-27">December 27, 2026</time>. GitHub badges show the latest CI status.</p>
+      <div class="filters" role="group" aria-label="Filter repositories">
+        <button type="button" aria-pressed="true" data-filter="all">All (5)</button>
+        <button type="button" aria-pressed="false" data-filter="ui">Playwright / UI</button>
+        <button type="button" aria-pressed="false" data-filter="sql">Python / SQL</button>
+        <button type="button" aria-pressed="false" data-filter="rls">PostgreSQL / RLS</button>
+        <button type="button" aria-pressed="false" data-filter="market">Financial Data</button>
+      </div>
+      <div class="repo-list">
+        <article class="repo" id="playwright-harness" data-filter="ui">
+          <div>
+            <h3><a href="https://github.com/rillenahan1234/playwright-e2e-api-harness">Playwright E2E &amp; REST API Harness <svg aria-hidden="true"><use href="#out"/></svg></a></h3>
+            <p>15 API checks and 10 browser flows at two screen sizes. Isolated workspaces, TypeScript page objects, network faults and trace reports.</p>
+          </div>
+          <a class="study" data-title="Retry idempotency" href="cases/retry-idempotency.html">60s case study <svg aria-hidden="true"><use href="#next"/></svg></a>
+          <a class="ci" href="https://github.com/rillenahan1234/playwright-e2e-api-harness/actions" aria-label="Playwright GitHub Actions"><img src="https://github.com/rillenahan1234/playwright-e2e-api-harness/actions/workflows/ci.yml/badge.svg?branch=main" alt="Playwright CI"></a>
+        </article>
+        <article class="repo" id="billing-pipeline" data-filter="sql">
+          <div>
+            <h3><a href="https://github.com/rillenahan1234/py-sql-ops-integrity-pipeline">Python + SQL Ops Integrity Pipeline <svg aria-hidden="true"><use href="#out"/></svg></a></h3>
+            <p><a href="https://github.com/rillenahan1234/py-sql-ops-integrity-pipeline/actions/runs/52100766815">35 tests</a> on Python 3.11 and 3.12. CSV quarantine, SHA-256 replay checks and SQLite reconciliation with CTEs and window functions.</p>
+          </div>
+          <a class="study" data-title="Billing reconciliation" href="cases/billing-reconciliation.html">60s case study <svg aria-hidden="true"><use href="#next"/></svg></a>
+          <a class="ci" href="https://github.com/rillenahan1234/py-sql-ops-integrity-pipeline/actions" aria-label="Billing GitHub Actions"><img src="https://github.com/rillenahan1234/py-sql-ops-integrity-pipeline/actions/workflows/ci.yml/badge.svg?branch=main" alt="Billing CI"></a>
+        </article>
+        <article class="repo" data-filter="rls">
+          <div>
+            <h3><a href="https://github.com/rillenahan1234/coachos-architecture-showcase">CoachOS PostgreSQL RLS &amp; Webhooks <svg aria-hidden="true"><use href="#out"/></svg></a></h3>
+            <p>26 tests on PostgreSQL 16. Synthetic accounts exercise tenant isolation, check-in constraints and repeated Stripe events.</p>
+          </div>
+          <a class="study" data-title="PostgreSQL RLS migration" href="cases/postgres-rls-migration.html">60s case study <svg aria-hidden="true"><use href="#next"/></svg></a>
+          <a class="ci" href="https://github.com/rillenahan1234/coachos-architecture-showcase/actions" aria-label="CoachOS GitHub Actions"><img src="https://github.com/rillenahan1234/coachos-architecture-showcase/actions/workflows/ci.yml/badge.svg?branch=main" alt="PostgreSQL CI"></a>
+        </article>
+        <article class="repo" data-filter="market">
+          <div>
+            <h3><a href="https://github.com/rillenahan1234/market-tape-qa-fixture">Market Tape QA &amp; DST Fixture <svg aria-hidden="true"><use href="#out"/></svg></a></h3>
+            <p><a href="https://github.com/rillenahan1234/market-tape-qa-fixture/actions/runs/52100775014">35 tests</a> for same-millisecond trades, corrections, late cancels, early closes and exact Decimal OHLCV and VWAP calculations.</p>
+          </div>
+          <a class="study" href="#demos" data-demo="market-tab">Try the demo <svg aria-hidden="true"><use href="#next"/></svg></a>
+          <a class="ci" href="https://github.com/rillenahan1234/market-tape-qa-fixture/actions" aria-label="Tape fixture GitHub Actions"><img src="https://github.com/rillenahan1234/market-tape-qa-fixture/actions/workflows/ci.yml/badge.svg?branch=main" alt="Tape CI"></a>
+        </article>
+        <article class="repo" data-filter="market">
+          <div>
+            <h3><a href="https://github.com/rillenahan1234/market-scanner-evening-demo">Market Scanner Evening Report <svg aria-hidden="true"><use href="#out"/></svg></a></h3>
+            <p>83 tests for a deterministic Decimal screener. It ranks complete feeds, quarantines incomplete ones and reports session times in Phoenix and New York.</p>
+          </div>
+          <a class="study" href="https://github.com/rillenahan1234/market-scanner-evening-demo/blob/main/examples/evening-report.md">Sample report <svg aria-hidden="true"><use href="#out"/></svg></a>
+          <a class="ci" href="https://github.com/rillenahan1234/market-scanner-evening-demo/actions" aria-label="Scanner GitHub Actions"><img src="https://github.com/rillenahan1234/market-scanner-evening-demo/actions/workflows/ci.yml/badge.svg?branch=main" alt="Scanner CI"></a>
+        </article>
+      </div>
+      <span id="filtered" class="sr-only" role="status"></span>
+    </section>
+
+    <section class="section" id="work" aria-labelledby="work-heading">
+      <h2 id="work-heading">Shipped systems</h2>
+      <div class="projects">
+        <article class="project" id="coachos">
+          <h3>CoachOS <span>20 clients</span></h3>
+          <p>I replaced four Google Sheets tabs with a React, TypeScript and PostgreSQL app for client records, programs, check-ins and billing.</p>
+          <p>Supabase row-level security isolates each client’s records. A unique Stripe event ID prevents duplicate processing. I handle uploads through Cloudflare R2, Vite builds on Vercel, bug triage and weekly client checks.</p>
+          <div class="links">
+            <a href="cases/postgres-rls-migration.html">60s case study <svg aria-hidden="true"><use href="#next"/></svg></a>
+            <a href="https://github.com/rillenahan1234/coachos-architecture-showcase">Architecture <svg aria-hidden="true"><use href="#out"/></svg></a>
+          </div>
+        </article>
+        <article class="project">
+          <h3>Milemark <span>Windows &amp; iOS</span></h3>
+          <p>I built a local-first tracking app in Python, pywebview, React and SwiftUI. It uses Windows DPAPI for local storage and syncs daily logs over the LAN.</p>
+          <p>The Swift suite covers old saves, tied timestamps and reading sessions across midnight. Two optional media tests were skipped. Node, pytest and Playwright check restored state, schemas and audio archives before replacement.</p>
+          <p class="test-count"><svg aria-hidden="true"><use href="#pass"/></svg>125 passed · 2 skipped · 0 failed</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="capabilities" aria-labelledby="cap-heading">
+      <h2 id="cap-heading">How I help teams</h2>
+      <div class="capabilities">
+        <article>
+          <svg aria-hidden="true"><use href="#terminal"/></svg>
+          <h3>QA automation</h3>
+          <p>I turn bug reports into repeatable Playwright and REST API tests, isolate flaky checks and document how to reproduce failures.</p>
+        </article>
+        <article>
+          <svg aria-hidden="true"><use href="#database"/></svg>
+          <h3>Technical operations</h3>
+          <p>I reconcile imports with Python and SQL, investigate Salesforce tickets and write runbooks for repeat incidents.</p>
+        </article>
+        <article>
+          <svg aria-hidden="true"><use href="#windows"/></svg>
+          <h3>Internal tools</h3>
+          <p>I map spreadsheet formulas and validation rules to PostgreSQL constraints and build React tools for day-to-day work.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="cta">
+      <div>
+        <h2>Hiring for QA or technical operations?</h2>
+        <p>Send the role, core hours and release cadence. I’ll reply directly.</p>
+      </div>
+      <a class="btn btn-primary" href="mailto:ril.lenahan@gmail.com"><svg aria-hidden="true"><use href="#mail"/></svg>Email Riley</a>
+    </section>
+  </main>
+  <footer class="shell footer">
+    <span>© 2026 Riley Lenahan</span>
+    <a href="resume.html">Resume</a>
+    <a href="https://github.com/rillenahan1234">GitHub</a>
+    <a id="email" href="mailto:ril.lenahan@gmail.com">ril.lenahan@gmail.com</a>
+  </footer>
+
+  <dialog id="palette" aria-label="Quick jump">
+    <div class="search">
+      <svg aria-hidden="true"><use href="#search"/></svg>
+      <input type="text" role="combobox" aria-label="Search commands" autocomplete="off" aria-autocomplete="list" aria-expanded="true" aria-controls="commands" placeholder="Search commands" autofocus>
+      <button type="button" aria-label="Close quick jump">Esc</button>
+    </div>
+    <div id="commands" role="listbox" aria-label="Commands"></div>
+    <p id="empty" hidden>No results. Try “billing” or “resume”.</p>
+    <div class="hints"><span>↑ ↓ Navigate</span><span>Enter Select</span><span>Esc Close</span></div>
+  </dialog>
+  <div class="toast" role="status"></div>
 </body>
 </html>
